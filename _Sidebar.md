@@ -9,4 +9,5 @@
 ## Usage
 
 * [Usage](/weilycoder/attention/wiki/Usage)
+  + [E](/weilycoder/attention/wiki/E)
   + [Pi](/weilycoder/attention/wiki/Pi)
