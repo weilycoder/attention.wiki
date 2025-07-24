@@ -99,3 +99,28 @@ Function : x**1 * (1-x)**1 * (3/4 + 1/2*x) * exp(1/2 * x)
 $$
 \int_{0}^{1} \frac{x \left(- 2 x^{2} - x + 3\right) e^{\frac{x}{2}}}{4} \mathrm{d}x
 $$
+
+# A + B * E^pi
+
+欲证明
+
+$$
+\mathrm{e}^{\pi} - 23 \gt 0
+$$
+
+运行
+
+```bash
+solve e_power_pi 1 -23
+```
+
+输出
+
+```text
+Bounds   : 0, pi
+Function : sin(x)**4 * (1-sin(x))**4 * (258895/47806 + -2015/1749*sin(x)) * exp(x)
+```
+
+$$
+\int_{0}^{\pi} \frac{65 \left(11949 - 2542 \sin{\left(x \right)}\right) \left(\sin{\left(x \right)} - 1\right)^{4} e^{x} \sin^{4}{\left(x \right)}}{143418} \mathrm{d}x
+$$
